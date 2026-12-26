@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyectos</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-sm navbar-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../index.html">Centro de Formación</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Abrir menú"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="cursos.html">Cursos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="nosotros.html">Nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="proyectos.html"
+                  >Proyectos</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contactos.html">Contactos</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <img
+        class="principal"
+        src="../assets/centro.jpg"
+        alt="Centro de Formación"
+      />
+      <h1>Centro de Formación Profesional</h1>
+    </header>
+    <main class="contenedor">
+      <h2>Proyectos recientes</h2>
+      <p class="intro">
+        Trabajos reales hechos por nuestros estudiantes junto a sus docentes.
+      </p>
+      <section class="datos">
+        <div class="dato"><strong>4</strong><span>proyectos</span></div>
+        <div class="dato"><strong>26</strong><span>estudiantes</span></div>
+        <div class="dato"><strong>2</strong><span>terminados</span></div>
+        <div class="dato"><strong>2</strong><span>en desarrollo</span></div>
+      </section>
+      <section class="proyectos-grid">
+        <article class="card proyecto" tabindex="0">
+          <img
+            src="../assets/informatica.jpg"
+            class="card-img-top"
+            alt="App de inscripciones"
+          />
+          <div class="card-body">
+            <span class="badge bg-warning">En desarrollo</span>
+            <small class="area">Informática</small>
+            <h3 class="card-title">App de inscripciones</h3>
+            <p>Aplicación web para anotarse a los cursos desde el celular.</p>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Avance de App de inscripciones"
+              aria-valuenow="70"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div class="progress-bar" style="width: 70%">70%</div>
+            </div>
+            <button
+              class="btn btn-curso mt-3"
+              type="button"
+              data-bs-toggle="modal"
+              data-bs-target="#m-app"
+            >
+              Ver detalles
+            </button>
+          </div>
+        </article>
+        <article class="card proyecto" tabindex="0">
+          <img
+            src="../assets/mecanica.jpg"
+            class="card-img-top"
+            alt="Bicicleta eléctrica"
+          />
+          <div class="card-body">
+            <span class="badge bg-warning">En desarrollo</span>
+            <small class="area">Mecánica</small>
+            <h3 class="card-title">Bicicleta eléctrica</h3>
+            <p>
+              Conversión de una bicicleta común en eléctrica, con motor y
+              batería.
+            </p>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Avance de Bicicleta eléctrica"
+              aria-valuenow="45"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div class="progress-bar" style="width: 45%">45%</div>
+            </div>
+            <button
+              class="btn btn-curso mt-3"
+              type="button"
+              data-bs-toggle="modal"
+              data-bs-target="#m-bici"
+            >
+              Ver detalles
+            </button>
+          </div>
+        </article>
+        <article class="card proyecto" tabindex="0">
+          <img
+            src="../assets/electricidad.jpg"
+            class="card-img-top"
+            alt="Taller con energía solar"
+          />
+          <div class="card-body">
+            <span class="badge bg-success">Terminado</span>
+            <small class="area">Electricidad</small>
+            <h3 class="card-title">Taller con energía solar</h3>
+            <p>
+              Instalación de paneles solares para alimentar las luces del
+              taller.
+            </p>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Avance de Taller con energía solar"
+              aria-valuenow="100"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div class="progress-bar" style="width: 100%">100%</div>
+            </div>
+            <button
+              class="btn btn-curso mt-3"
+              type="button"
+              data-bs-toggle="modal"
+              data-bs-target="#m-solar"
+            >
+              Ver detalles
+            </button>
+          </div>
+        </article>
+        <article class="card proyecto" tabindex="0">
+          <img
+            src="../assets/carpinteria.jpg"
+            class="card-img-top"
+            alt="Muebles reciclados"
+          />
+          <div class="card-body">
+            <span class="badge bg-success">Terminado</span>
+            <small class="area">Carpintería</small>
+            <h3 class="card-title">Muebles reciclados</h3>
+            <p>Mesas y bancos hechos con madera de pallets recuperados.</p>
+            <div
+              class="progress"
+              role="progressbar"
+              aria-label="Avance de Muebles reciclados"
+              aria-valuenow="100"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div class="progress-bar" style="width: 100%">100%</div>
+            </div>
+            <button
+              class="btn btn-curso mt-3"
+              type="button"
+              data-bs-toggle="modal"
+              data-bs-target="#m-muebles"
+            >
+              Ver detalles
+            </button>
+          </div>
+        </article>
+      </section>
+      <div
+        class="modal fade"
+        id="m-app"
+        tabindex="-1"
+        aria-labelledby="mt-app"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 class="modal-title" id="mt-app">App de inscripciones</h3>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                Los estudiantes diseñan formularios, validan datos y prueban la
+                app con aspirantes reales. Ya funciona la preinscripción y falta
+                el panel de administración.
+              </p>
+              <ul>
+                <li><strong>Área:</strong> Informática</li>
+                <li><strong>Tecnologías:</strong> HTML, CSS, JavaScript</li>
+                <li><strong>Inicio:</strong> Marzo 2026</li>
+                <li><strong>Equipo:</strong> 6 estudiantes y 1 docente</li>
+              </ul>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-curso"
+                data-bs-dismiss="modal"
+              >
+                Cerrar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade"
+        id="m-bici"
+        tabindex="-1"
+        aria-labelledby="mt-bici"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 class="modal-title" id="mt-bici">Bicicleta eléctrica</h3>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                Se montó el motor en la rueda trasera. Se están probando el
+                sistema de frenos y el controlador de velocidad.
+              </p>
+              <ul>
+                <li><strong>Área:</strong> Mecánica</li>
+                <li>
+                  <strong>Tecnologías:</strong> Motor 250 W, batería de litio
+                </li>
+                <li><strong>Inicio:</strong> Abril 2026</li>
+                <li><strong>Equipo:</strong> 5 estudiantes y 1 docente</li>
+              </ul>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-curso"
+                data-bs-dismiss="modal"
+              >
+                Cerrar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade"
+        id="m-solar"
+        tabindex="-1"
+        aria-labelledby="mt-solar"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 class="modal-title" id="mt-solar">
+                Taller con energía solar
+              </h3>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                Los estudiantes calcularon el consumo, instalaron los paneles y
+                conectaron el tablero. El taller ya usa energía solar durante el
+                día.
+              </p>
+              <ul>
+                <li><strong>Área:</strong> Electricidad</li>
+                <li>
+                  <strong>Tecnologías:</strong> Paneles, inversor y tablero
+                </li>
+                <li><strong>Inicio:</strong> Noviembre 2025</li>
+                <li><strong>Equipo:</strong> 8 estudiantes y 2 docentes</li>
+              </ul>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-curso"
+                data-bs-dismiss="modal"
+              >
+                Cerrar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade"
+        id="m-muebles"
+        tabindex="-1"
+        aria-labelledby="mt-muebles"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 class="modal-title" id="mt-muebles">Muebles reciclados</h3>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p>
+                Se recuperó madera, se diseñaron los muebles y se armaron para
+                el patio del centro.
+              </p>
+              <ul>
+                <li><strong>Área:</strong> Carpintería</li>
+                <li><strong>Tecnologías:</strong> Madera, lijado y barniz</li>
+                <li><strong>Inicio:</strong> Octubre 2025</li>
+                <li><strong>Equipo:</strong> 7 estudiantes y 1 docente</li>
+              </ul>
+            </div>
+            <div class="modal-footer">
+              <button
+                type="button"
+                class="btn btn-curso"
+                data-bs-dismiss="modal"
+              >
+                Cerrar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <a class="volver" href="../index.html">Volver al inicio</a>
+    <footer>
+      <p>&copy; 2026 Centro de Formación. Todos los derechos reservados.</p>
+      <ul>
+        <li>
+          <a
+            href="https://www.instagram.com/centroformacion"
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://www.facebook.com/centroformacion"
+            target="_blank"
+            rel="noopener"
+            >Facebook</a
+          >
+        </li>
+        <li><a href="mailto:info@centroformacion.com">Email</a></li>
+      </ul>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

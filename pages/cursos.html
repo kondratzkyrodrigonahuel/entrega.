@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cursos</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-sm navbar-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../index.html">Centro de Formación</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Abrir menú"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a class="nav-link" href="../index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="cursos.html"
+                  >Cursos</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="nosotros.html">Nosotros</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="proyectos.html">Proyectos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contactos.html">Contactos</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <img
+        class="principal"
+        src="../assets/centro.jpg"
+        alt="Centro de Formación"
+      />
+      <h1>Centro de Formación Profesional</h1>
+    </header>
+    <main class="cursos-lista">
+      <h2>Nuestros cursos</h2>
+      <section class="oficio">
+        <h2>Informática</h2>
+        <img src="../assets/programacion-web.jpg" alt="Informática" />
+        <div class="accordion" id="ac-informatica">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#informatica-0"
+                aria-expanded="true"
+                aria-controls="informatica-0"
+              >
+                Desarrollo Web
+              </button>
+            </h3>
+            <div
+              id="informatica-0"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#ac-informatica"
+            >
+              <div class="accordion-body">
+                <p>
+                  Aprende a crear sitios web modernos y funcionales utilizando
+                  HTML, CSS y JavaScript.
+                </p>
+                <p>
+                  <strong>Duración:</strong> 6 meses.
+                  <strong>Nivel:</strong> Inicial.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#informatica-1"
+                aria-expanded="false"
+                aria-controls="informatica-1"
+              >
+                Excel
+              </button>
+            </h3>
+            <div
+              id="informatica-1"
+              class="accordion-collapse collapse"
+              data-bs-parent="#ac-informatica"
+            >
+              <div class="accordion-body">
+                <p>
+                  Domina las herramientas de Excel y aprende a analizar datos,
+                  crear informes y automatizar tareas.
+                </p>
+                <p>
+                  <strong>Duración:</strong> 3 meses.
+                  <strong>Nivel:</strong> Inicial.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#informatica-2"
+                aria-expanded="false"
+                aria-controls="informatica-2"
+              >
+                Reparación de PC
+              </button>
+            </h3>
+            <div
+              id="informatica-2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#ac-informatica"
+            >
+              <div class="accordion-body">
+                <p>
+                  Armado, mantenimiento y solución de fallas comunes de
+                  computadoras.
+                </p>
+                <p>
+                  <strong>Duración:</strong> 4 meses.
+                  <strong>Nivel:</strong> Inicial.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="oficio">
+        <h2>Mecánica</h2>
+        <img src="../assets/mecanica.jpg" alt="Mecánica" />
+        <div class="accordion" id="ac-mecanica">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mecanica-0"
+                aria-expanded="true"
+                aria-controls="mecanica-0"
+              >
+                Mecánica Automotriz
+              </button>
+            </h3>
+            <div
+              id="mecanica-0"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#ac-mecanica"
+            >
+              <div class="accordion-body">
+                <p>
+                  Aprende diagnóstico, reparación y mantenimiento de vehículos.
+                </p>
+                <p>
+                  <strong>Duración:</strong> 8 meses.
+                  <strong>Nivel:</strong> Inicial.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mecanica-1"
+                aria-expanded="false"
+                aria-controls="mecanica-1"
+              >
+                Mecánica de Motos
+              </button>
+            </h3>
+            <div
+              id="mecanica-1"
+              class="accordion-collapse collapse"
+              data-bs-parent="#ac-mecanica"
+            >
+              <div class="accordion-body">
+                <p>Motor, frenos y mantenimiento general de motocicletas.</p>
+                <p>
+                  <strong>Duración:</strong> 5 meses.
+                  <strong>Nivel:</strong> Inicial.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="oficio">
+        <h2>Electricidad</h2>
+        <img src="../assets/electricidad.jpg" alt="Electricidad" />
+        <div class="accordion" id="ac-electricidad">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#electricidad-0"
+                aria-expanded="true"
+                aria-controls="electricidad-0"
+              >
+                Electricidad Residencial
+              </button>
+            </h3>
+            <div
+              id="electricidad-0"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#ac-electricidad"
+            >
+              <div class="accordion-body">
+                <p>
+                  Principios básicos e instalaciones eléctricas en viviendas de
+                  manera segura.
+                </p>
+                <p>
+                  <strong>Duración:</strong> 6 meses.
+                  <strong>Nivel:</strong> Inicial.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#electricidad-1"
+                aria-expanded="false"
+                aria-controls="electricidad-1"
+              >
+                Tableros Eléctricos
+              </button>
+            </h3>
+            <div
+              id="electricidad-1"
+              class="accordion-collapse collapse"
+              data-bs-parent="#ac-electricidad"
+            >
+              <div class="accordion-body">
+                <p>Armado de tableros y uso de protecciones.</p>
+                <p>
+                  <strong>Duración:</strong> 3 meses.
+                  <strong>Nivel:</strong> Intermedio.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#electricidad-2"
+                aria-expanded="false"
+                aria-controls="electricidad-2"
+              >
+                Energía Solar
+              </button>
+            </h3>
+            <div
+              id="electricidad-2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#ac-electricidad"
+            >
+              <div class="accordion-body">
+                <p>Introducción a paneles solares y su instalación.</p>
+                <p>
+                  <strong>Duración:</strong> 4 meses.
+                  <strong>Nivel:</strong> Intermedio.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="oficio">
+        <h2>Carpintería</h2>
+        <img src="../assets/carpinteria.jpg" alt="Carpintería" />
+        <div class="accordion" id="ac-carpinteria">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#carpinteria-0"
+                aria-expanded="true"
+                aria-controls="carpinteria-0"
+              >
+                Carpintería Básica
+              </button>
+            </h3>
+            <div
+              id="carpinteria-0"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#ac-carpinteria"
+            >
+              <div class="accordion-body">
+                <p>
+                  Uso seguro de herramientas y construcción de muebles
+                  sencillos.
+                </p>
+                <p>
+                  <strong>Duración:</strong> 4 meses.
+                  <strong>Nivel:</strong> Inicial.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#carpinteria-1"
+                aria-expanded="false"
+                aria-controls="carpinteria-1"
+              >
+                Muebles a Medida
+              </button>
+            </h3>
+            <div
+              id="carpinteria-1"
+              class="accordion-collapse collapse"
+              data-bs-parent="#ac-carpinteria"
+            >
+              <div class="accordion-body">
+                <p>Diseño, medición y armado de muebles para cada espacio.</p>
+                <p>
+                  <strong>Duración:</strong> 6 meses.
+                  <strong>Nivel:</strong> Intermedio.
+                </p>
+                <a class="btn btn-curso" href="./contactos.html">Consultar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <a class="volver" href="../index.html">Volver al inicio</a>
+    <footer>
+      <p>&copy; 2026 Centro de Formación. Todos los derechos reservados.</p>
+      <ul>
+        <li>
+          <a
+            href="https://www.instagram.com/centroformacion"
+            target="_blank"
+            rel="noopener"
+            >Instagram</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://www.facebook.com/centroformacion"
+            target="_blank"
+            rel="noopener"
+            >Facebook</a
+          >
+        </li>
+        <li><a href="mailto:info@centroformacion.com">Email</a></li>
+      </ul>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
